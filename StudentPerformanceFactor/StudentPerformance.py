@@ -5,7 +5,7 @@ import seaborn as sns
 from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LinearRegression
 from sklearn.metrics import mean_squared_error, r2_score
-df = pd.read_csv(r'C:\Users\Farooq\Desktop\New folder (4)\StudentPerformanceFactors.csv')
+df = pd.read_csv(r'C:\Users\Farooq\Desktop\New folder (4)\InternshipTask\StudentPerformanceFactor\StudentPerformanceFactors.csv')
 print(df.head())
 print(df.isnull().sum())
 print(df.duplicated().sum())
@@ -53,5 +53,5 @@ plt.scatter(y_test , y_pred , alpha = 0.6 ,color='blue')
 plt.plot([y_test.min() , y_test.max()] , [y_test.min() , y_test.max()] , 'r--')
 plt.xlabel("Actual Exam Score")
 plt.ylabel("Predicted Exam Score")
-plt.title("Acual Exam Score vs Predicted Exam Score")
+plt.title("Actual Exam Score vs Predicted Exam Score")
 plt.show()
